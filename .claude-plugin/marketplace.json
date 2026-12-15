@@ -1,0 +1,13 @@
+{
+  "name": "ai-dialogue-board",
+  "description": "AI との相談や設計レビューを進める AI対話ボードを作成・更新する。PC ブラウザで直接開ける単体の HTML ファイルで、回答、コメント、決定事項を管理する。",
+  "owner": {
+    "name": "vrshuriken"
+  },
+  "plugins": [
+    {
+      "name": "ai-dialogue-board",
+      "source": "./plugins/ai-dialogue-board"
+    }
+  ]
+}

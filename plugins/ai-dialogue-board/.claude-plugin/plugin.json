@@ -1,0 +1,11 @@
+{
+  "name": "ai-dialogue-board",
+  "displayName": "AI Dialogue Board",
+  "version": "0.1.0",
+  "description": "AI との相談や設計レビューを進める AI対話ボードを作成・更新する。PC ブラウザで直接開ける単体の HTML ファイルで、回答、コメント、決定事項を管理する。",
+  "repository": "https://github.com/vrshuriken/ai-dialogue-board",
+  "license": "MIT",
+  "author": {
+    "name": "vrshuriken"
+  }
+}
