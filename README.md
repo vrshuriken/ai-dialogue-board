@@ -8,12 +8,17 @@ AI対話ボードは、AI との相談や設計レビューを進めるための
 
 Mac／Windows の Codex と Claude Code で利用できます。配布元はリポジトリのデフォルトブランチです。
 
+### ChatGPTアプリ
+ChatGPTアプリ > プラグイン > 追加 > マーケットプレイスを追加 ボタンを押し、[GitHub リポジトリ](https://github.com/vrshuriken/ai-dialogue-board) の URL または `vrshuriken/ai-dialogue-board` を追加します。
+追加後の画面でAI Dialogue Boardを選択し「プラグインをインストール」を押します。あるいは ChatGPTアプリ > プラグイン > ディレクトリを参照 > プラグインを検索 欄に「ai-dialogue-board」を入力し検索し表示されたai-dialogue-boardの+ボタンを押します。
+
 ### Codex
 
-ターミナルでマーケットプレイスを追加します。デスクトップアプリのプラグイン一覧で **AI Dialogue Board** を選んでインストールし、新しいチャットを開きます。表示されない場合はアプリを再起動します。
+ターミナルで次のコマンドを実行し、新しいセッションを開きます。表示されない場合はアプリを再起動します。
 
 ```text
 codex plugin marketplace add vrshuriken/ai-dialogue-board
+codex plugin add ai-dialogue-board@ai-dialogue-board
 ```
 
 ### Claude Code
@@ -31,7 +36,7 @@ claude plugin install ai-dialogue-board@ai-dialogue-board
 
 ## 使い方
 
-1. AI に「この設計を相談するための AI対話ボードを作って」と伝えます。
+1. AI に「この設計を相談するための AI対話ボードを作って」と伝えます。codexでは「@ai-dialogue-board」、Claudeでは「/ai-dialogue-board」とチャットしても使えます。
 2. 作業フォルダに作成された HTML ファイルを PC ブラウザで直接開きます。HTML ファイルの作成先を指定した場合は、そのフォルダから開きます。AI の質問に回答し、必要な箇所にコメントを付けて「保存」を押します。
 3. 「コピー」で保存済みの回答とコメントをコピーしてチャットに貼り付けるか、「コメントを書き出す」で作成した JSON をチャットで共有します。AI は合意した内容を「決定事項」に記録し、次の質問を「議論事項」に追加します。
 4. 相談がまとまったら、必要に応じて「このボードの設計で実装して」のように、ボードの決定事項を使って次の作業を依頼します。
